@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:title="Domov" />
+
+        <item
+            android:id="@+id/nav_akcijski"
+            android:title="Akcijski filmi" />
+
+        <item
+            android:id="@+id/nav_komedije"
+            android:title="Komedije" />
+
+        <item
+            android:id="@+id/nav_scifi"
+            android:title="Znanstvena fantastika" />
+
+        <item
+            android:id="@+id/nav_favorites"
+            android:title="Priljubljeni filmi" />
+
+    </group>
+
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Nastavitve" />
+
+    <item
+        android:id="@+id/nav_share"
+        android:title="Deli aplikacijo" />
+
+    <item
+        android:id="@+id/nav_about"
+        android:title="O aplikaciji" />
+
+</menu>
